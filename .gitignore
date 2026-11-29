@@ -14,3 +14,6 @@ wheels/
 
 # Data directory
 data/
+
+# VSCode
+.vscode/
